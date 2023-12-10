@@ -6,6 +6,8 @@ Pagina 1 is de Homepagina, 2 is de hulp pagina, pagina 3 "over mij" en de laatst
 In pagina 1 en 2 zijn groene buttons te zien waarboven het kopje intake staat. Wanneer de gebruiker op deze button klikt is de bedoeling dat deze geleid wordt naar pagina 4 met het intake formulier.
 Op de homepagina is ook de navbar te vinden en dus staat ook de navigatie van pagina naar pagina aanegegeven.
 
+
+De document met de schets erin: 
 [Scanned Documents (4).pdf](https://github.com/Tindyy/Kom-en-Leef/files/13628521/Scanned.Documents.4.pdf)
 
 Overflow
