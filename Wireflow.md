@@ -1,16 +1,20 @@
-## Handmatige schets
+## Button
+![image](https://github.com/Tindyy/Kom-en-Leef/assets/124198442/1ccef954-3ebc-463d-a57f-c879039abd85)
 
-In de schets zijn 4 pagina's te zien. De stippellijn geeft aan wat er in het scherm te zien komt wanneer je scrollt op elke pagina. 
-Pagina 1 is de Homepagina, 2 is de hulp pagina, pagina 3 "over mij" en de laatste is 4 waarin de contact informatie en intakegesprek formulier te vinden zijn. 
-In pagina 1 en 2 zijn groene buttons te zien waarboven het kopje intake staat. Wanneer de gebruiker op deze button klikt is de bedoeling dat deze geleid wordt naar pagina 4 met het intake formulier.
-Op de homepagina is ook de navbar te vinden en dus staat ook de navigatie van pagina naar pagina aanegegeven.
+Explanation
+***
+First, you see the button in its default state. When hovering over the button the color of the button becomes darker and the text becomes lighter. When clicked, the button turns dark green with the same color text as when hovered over.
 
 
-De document met de schets erin: 
-[Scanned Documents (4).pdf](https://github.com/Tindyy/Kom-en-Leef/files/13628521/Scanned.Documents.4.pdf)
+## Form-1
+![image](https://github.com/Tindyy/Kom-en-Leef/assets/124198442/d4ec8584-160f-4979-bb0a-41886e91a377)
+Explanation
+***
+In the default state, you'll see that the form has not been edited or interacted with. When the data is incorrect the user will see the error state.
 
-## Overflow
+## Form-2
 
-Ik ben vrij nieuw met het concept van overflow dus het zal voor nu geen uitgebreide wireflow laten zien. Hierbij de wireflow schets in Overflow.
-
-![image](https://github.com/Tindyy/Kom-en-Leef/assets/124198442/6bbabc78-688e-4f98-abdb-485d54ea2fdc)
+![image](https://github.com/Tindyy/Kom-en-Leef/assets/124198442/d2000f14-ddb1-4958-bc7c-755f1cf1c6a1)
+Explanation
+***
+In the default state, you'll see that the form has not been edited or interacted with. When the form has been completed with data, a button will appear for the user to be able to send. When the data has been send, the user will see that "verstuur" has changed to "verzonden" to confirm.
