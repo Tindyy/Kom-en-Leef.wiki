@@ -17,4 +17,4 @@ In the default state, you'll see that the form has not been edited or interacted
 ![image](https://github.com/Tindyy/Kom-en-Leef/assets/124198442/d2000f14-ddb1-4958-bc7c-755f1cf1c6a1)
 Explanation
 ***
-In the default state, you'll see that the form has not been edited or interacted with. When the form has been completed with data, a button will appear for the user to be able to send. When the data has been send, the user will see that "verstuur" has changed to "verzonden" to confirm.
+In the default state, you'll see that the form has not been edited or interacted with. When the form has been completed with data, the text button will appear a lighter color. When the data has been send, the user will see that "verstuur" has changed to "verzonden" to confirm.
